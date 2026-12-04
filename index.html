@@ -6,20 +6,21 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#7A1C24">
 <title>Blood Doctor News, Friday 4 December 2026</title>
-<meta name="description" content="Blood Doctor News, Friday 4 December 2026. Clinical and laboratory haematology stories with practical tips and three MCQs.">
+<meta name="description" content="Blood Doctor News, Friday 4 December 2026. Balanced clinical and laboratory haematology, with practical tips and MCQs.">
 <meta property="og:title" content="Blood Doctor News, Friday 4 December 2026">
-<meta property="og:description" content="Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL">
+<meta property="og:description" content="Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL | Two DOAC anti-Xa assays agree overall, but not near the cut-offs">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Blood Doctor News">
 <meta property="og:url" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/editions/2026-12-04.html">
-<meta property="og:image" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/og-2026-12-04.png">
+<meta property="og:image" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/og-2026-12-04-v2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Blood Doctor News, Friday 4 December 2026. Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Blood Doctor News, Friday 4 December 2026. Clinical: Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL. Laboratory: Two DOAC anti-Xa assays agree overall, but not near the cut-offs.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Blood Doctor News, Friday 4 December 2026">
-<meta name="twitter:description" content="Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL">
-<meta name="twitter:image" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/og-2026-12-04.png">
+<meta name="twitter:description" content="Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL | Two DOAC anti-Xa assays agree overall, but not near the cut-offs">
+<meta name="twitter:image" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/og-2026-12-04-v2.jpg">
 <link rel="icon" type="image/png" sizes="32x32" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/favicon-16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/apple-touch-icon.png">
@@ -106,7 +107,8 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,4.2vw,50px);l
 .nav-brand{min-height:44px}
 .label{display:block;font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin:14px 0 4px}
 .lead-body p,.story p,.brief p{margin:0 0 9px}
-.lead-body p.opener::first-letter{font-family:var(--display);font-weight:800;float:left;font-size:3.4em;line-height:.78;padding:6px 8px 0 0;color:var(--maroon)}
+.lead-body p.opener .drop{font-family:var(--display);font-weight:800;float:left;font-size:2.7em;line-height:.8;padding:2px 0 0 0;margin:0 .02em 0 0;color:var(--maroon);letter-spacing:0}
+.lead.lab-lead .lead-body p.opener .drop{color:var(--lab)}
 .tips{list-style:none;margin:0 0 6px;padding:0}
 .tips li{padding:0 0 6px 1.15em;position:relative;line-height:1.42}
 .tips li::before{content:"\2022";position:absolute;left:.1em;color:var(--maroon);font-weight:700}
@@ -225,21 +227,57 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
 .drop.sm{width:9px;height:13px;display:inline-block;vertical-align:-1px;margin:0 4px}
 .footer-note{font-size:14px;font-style:italic;color:var(--muted);margin-top:8px}
 
+/* Dual equal leads, action bar, rail row */
+.balance-strip{
+  display:flex;align-items:center;justify-content:center;gap:0;padding:7px 0 6px;
+  font-family:var(--display);font-weight:700;font-size:12.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--maroon);
+}
+.balance-strip .sep{margin:0 .75em;color:var(--ink);font-weight:500}
+.heroes{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding:18px var(--pad) 8px;
+}
+.lead{min-width:0;padding:0}
+.lead.clin-lead{border-top:3px solid var(--maroon);padding-top:12px}
+.lead.lab-lead{border-top:3px solid var(--lab);padding-top:12px}
+.lead h1{font-size:clamp(26px,3.2vw,36px);line-height:1.1}
+.lead-tag{
+  display:inline-block;font-family:var(--display);font-weight:800;font-size:11px;
+  letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;margin:0 0 8px;
+  border:1px solid var(--maroon);color:var(--maroon);
+}
+.lead.lab-lead .lead-tag{border-color:var(--lab);color:var(--lab)}
+.lead.lab-lead .kicker,.lead.lab-lead .label,.lead.lab-lead .caution strong{color:var(--lab)}
+.fig-tri{grid-template-columns:1fr 1fr 1fr !important}
+.fig-tri .vs{display:none}
+.actions{
+  display:flex;flex-wrap:wrap;gap:8px;padding:12px var(--pad) 8px;
+  border-top:1px solid var(--hair);
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+  padding:0 14px;border:1.5px solid var(--maroon);background:transparent;color:var(--maroon);
+  font-family:var(--display);font-weight:700;font-size:13.5px;letter-spacing:.06em;
+  text-transform:uppercase;text-decoration:none;border-radius:3px;cursor:pointer;line-height:1;
+}
+.btn:hover{background:var(--tip-bg)}
+.btn-wa{background:var(--maroon);color:#fff}
+.btn-wa:hover{background:#5e141b;color:#fff}
+.btn[hidden]{display:none}
+.rail-row{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding:8px var(--pad) 10px}
+.print-answers{display:none}
+
 /* Tablet: 2 columns */
 @media (min-width:700px){
+  .heroes{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px}
+  .rail-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 36px}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 30px}
   .mcq-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 26px}
-  .rail{grid-template-columns:1fr 1fr;gap:26px}
 }
-/* Desktop: lead + rail, newspaper columns */
 @media (min-width:1024px){
   body{font-size:17.5px}
-  .front{grid-template-columns:minmax(0,2.05fr) minmax(0,1fr);gap:34px}
-  .lead{padding-right:6px}
-  .rail{grid-template-columns:1fr;border-left:1px solid var(--rule);padding-left:28px}
-  .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 30px}
   .cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .mcq-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 26px}
+  .mcq-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 26px}
 }
 @media (max-width:760px){
   .dateline{display:none}
@@ -263,20 +301,39 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
 @media print{
-  body{background:#fff;font-size:11.5pt}
-  .page{box-shadow:none;max-width:none}
-  .topnav,.skip,.try-again,.scoreline{display:none}
+  body{background:#fff;font-size:11pt}
+  .page{box-shadow:none;max-width:none;margin:0}
+  .wordmark .name{font-size:42px}
+  .wm-news{font-size:16px;letter-spacing:.5em;padding:2px 0 6px}
+  .masthead{padding-bottom:4px}
+  .topnav,.skip,.try-again,.scoreline,.actions{display:none !important}
   .story,.brief,.mcq,.figures,.tip-box{break-inside:avoid}
-  html.js details.answer,details.answer{display:block}
-  details.answer::details-content{content-visibility:visible;display:block;height:auto}
-  details.answer summary{display:none}
+  .lead{break-inside:auto}
+  .masthead{break-after:avoid}
+  .heroes{break-inside:auto;break-before:avoid}
+  .heroes{grid-template-columns:1fr 1fr;gap:16px 24px;padding-left:0;padding-right:0}
+  .rail-row{grid-template-columns:1fr 1fr;padding-left:0;padding-right:0}
+  .masthead,.section,.rail-row,.heroes,footer{padding-left:0;padding-right:0}
+  html.js details.answer:not([open]){display:none}
+  #mcqs details.answer, #mcqs .try-again, #mcq-score{display:none !important}
   a{color:inherit;text-decoration:none}
   .cards,.mcq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .print-answers{
+    display:block;break-before:page;padding-top:8px;
+  }
+  .print-answers h2{
+    font-family:var(--display);font-weight:800;font-size:22px;margin:0 0 12px;
+    text-align:center;
+  }
+  .print-answers .pa{
+    break-inside:avoid;margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid var(--hair);
+  }
+  .print-answers h3{font-family:var(--display);font-size:16px;margin:0 0 4px}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#lead">Skip to the lead story</a>
+<a class="skip" href="#lead">Skip to the lead stories</a>
 <div class="page" id="top">
 <header class="masthead">
   <div class="rule-double"></div>
@@ -285,6 +342,8 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
   <div class="rule-double black"></div>
   <div class="dateline"><span class="left">Clinical and laboratory haematology</span><span class="center">Friday 4 December 2026</span><span class="right">Papers to 3 Dec</span></div>
   <div class="dateline-m"><span>Friday 4 December 2026</span><span class="sep">&nbsp;·&nbsp;</span><span>Papers to 3 Dec</span></div>
+  <div class="rule-single"></div>
+  <div class="balance-strip"><span>Clinical</span><span class="sep">|</span><span>Laboratory</span></div>
   <div class="rule-single"></div>
 </header>
 <nav class="topnav" aria-label="Sections">
@@ -298,33 +357,54 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
   </div>
 </nav>
 
-<section class="front" id="lead" aria-labelledby="lead-h">
-  <article class="lead">
+<section class="heroes" aria-label="Today's clinical and laboratory leads">
+  <article class="lead clin-lead" id="lead">
+    <p class="lead-tag">Clinical</p>
     <p class="kicker">Lymphoma · POLARIX genetic substudy</p>
-    <h1 id="lead-h">Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL</h1>
+    <h1 id="clin-lead-h">Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL</h1>
     <p class="standfirst">In a genetic substudy of POLARIX, the gain from polatuzumab vedotin was large in the C5 subtype and absent in subtypes C1 to C4.</p>
     <p class="cite">Calabretta et al. Blood 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43131212/">PMID 43131212</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1182/blood.2026035571">DOI 10.1182/blood.2026035571</a></p>
     <div class="lead-body">
-      <p class="opener">POLARIX showed that Pola-R-CHP prolonged progression-free survival (PFS) compared with R-CHOP in newly diagnosed, intermediate- to high-risk diffuse large B-cell lymphoma (DLBCL). This analysis asked whether that benefit is spread evenly. The authors genotyped all available diagnostic biopsies from POLARIX by whole exome sequencing and sorted them into five genetic subtypes, C1 to C5, using their DLBclass classifier.</p>
+      <p class="opener"><span class="drop">P</span>OLARIX showed that Pola-R-CHP prolonged progression-free survival (PFS) compared with R-CHOP in newly diagnosed, intermediate- to high-risk diffuse large B-cell lymphoma (DLBCL). This analysis asked whether that benefit is spread evenly. The authors genotyped all available diagnostic biopsies from POLARIX by whole exome sequencing and sorted them into five genetic subtypes, C1 to C5, using their DLBclass classifier.</p>
       <span class="label">Main take</span>
       <p class="take">In C5 DLBCL, a high-risk subtype with frequent CD79B and MYD88<sup>L265P</sup> mutations, 5-year PFS was 70.4% with Pola-R-CHP against 40.7% with R-CHOP (HR 0.37, p=0.002). The difference held after adjustment for clinical variables and cell of origin. In subtypes C1 to C4, PFS was similar with the two regimens.</p>
       <span class="label">Practical tips</span>
       <ul class="tips"><li>The polatuzumab benefit in POLARIX looks concentrated in one genetic group, not shared by all DLBCL.</li><li>C5 overlaps with the ABC, MCD and MYD88/CD79B-mutated biology. If your centre already reports MYD88<sup>L265P</sup> and CD79B mutations, those results may flag patients most likely to gain from Pola-R-CHP.</li><li>Do not use this to withhold polatuzumab from C1 to C4 patients. DLBclass is a research classifier, and this is a retrospective substudy of one trial.</li></ul>
       <p class="caution"><strong>Caution</strong> Retrospective substudy. The abstract gives no subtype numbers or confidence interval, and DLBclass is not a routine test in most laboratories.</p>
-      <aside class="figures" aria-label="Key figures">
-<h2>The figures</h2>
-<p class="fig-label">5-year PFS in C5 DLBCL (POLARIX)</p>
-<div class="fig-pair"><div><strong>70.4%</strong><span>Pola-R-CHP</span></div><div class="vs">vs</div><div><strong>40.7%</strong><span>R-CHOP</span></div></div>
-<p class="fig-note">HR 0.37, p=0.002 &nbsp;·&nbsp; C1 to C4: PFS comparable between regimens</p>
-</aside>
+      <aside class="figures" aria-label="Key figures"><h2>The figures</h2><p class="fig-label">5-year PFS in C5 DLBCL (POLARIX)</p><div class="fig-pair"><div><strong>70.4%</strong><span>Pola-R-CHP</span></div><div class="vs">vs</div><div><strong>40.7%</strong><span>R-CHOP</span></div></div><p class="fig-note">HR 0.37, p=0.002 &nbsp;·&nbsp; C1 to C4: PFS comparable between regimens</p></aside>
     </div>
   </article>
-  <aside class="rail" aria-label="Tip of the day and In brief">
+  <article class="lead lab-lead" id="lab-lead">
+    <p class="lead-tag">Laboratory</p>
+    <p class="kicker lab">Laboratory · DOAC anti-Xa assays</p>
+    <h1 id="lab-h">Two DOAC anti-Xa assays agree overall, but not near the cut-offs</h1>
+    <p class="standfirst">Two chromogenic assays moved together, but one read apixaban higher by a median of 12.4 ng/mL, enough to change the class near a decision threshold.</p>
+    <p class="cite">Lee et al. Blood Coagul Fibrinolysis 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43114752/">PMID 43114752</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1097/MBC.0000000000001477">DOI 10.1097/MBC.0000000000001477</a></p>
+    <div class="lead-body">
+      <p class="opener"><span class="drop">L</span>ee and Kim compared BIOPHEN Heparin LRT with BIOPHEN DiXaI on residual plasma from patients taking apixaban, edoxaban or rivaroxaban. The practical question was whether the two assays agree near the usual decision thresholds of 30, 50 and 100 ng/mL.</p>
+      <span class="label">Main take</span>
+      <p class="take">Paired results were available for 297 samples (135 apixaban, 98 edoxaban, 64 rivaroxaban). Correlation was strong (Spearman 0.981 to 0.995). LRT read higher than DiXaI for apixaban, by a median of 12.4 ng/mL. Classification concordance at 30 ng/mL was 94.6% for apixaban, 83.1% for edoxaban and 93.6% for rivaroxaban.</p>
+      <span class="label">Practical tips</span>
+      <ul class="tips"><li>Do not switch assays in the middle of following a patient on a DOAC, especially when the result sits near a decision threshold.</li><li>If your laboratory changes its DOAC anti-Xa assay, check agreement near 30 and 50 ng/mL on its own samples before reporting.</li><li>When a level near a threshold will decide on reversal, surgery or restarting treatment, read it with the timing of the last dose and the clinical picture.</li></ul>
+      <p class="caution"><strong>Caution</strong> Single centre. The authors say the assays were not shown to be interchangeable and no assay-specific cut-offs were set.</p>
+      <aside class="figures" aria-label="Key figures"><h2>The figures</h2><p class="fig-label">Classification concordance at 30 ng/mL</p><div class="fig-pair fig-tri"><div><strong>94.6%</strong><span>Apixaban</span></div><div><strong>83.1%</strong><span>Edoxaban</span></div><div><strong>93.6%</strong><span>Rivaroxaban</span></div></div><p class="fig-note">Median LRT minus DiXaI for apixaban: +12.4 ng/mL &nbsp;·&nbsp; Spearman 0.981 to 0.995</p></aside>
+    </div>
+  </article>
+</section>
+
+<div class="actions" aria-label="Download and share">
+  <a class="btn" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/downloads/blood-doctor-news-2026-12-04.pdf" download="blood-doctor-news-2026-12-04.pdf">Download PDF</a>
+  <a class="btn" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/downloads/blood-doctor-news-2026-12-04.png" download="blood-doctor-news-2026-12-04.png">Download image</a>
+  <a class="btn" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/downloads/blood-doctor-news-2026-12-04.html" download="blood-doctor-news-2026-12-04.html">Save page</a>
+  <a class="btn btn-wa" id="share-wa" href="https://wa.me/?text=Blood%20Doctor%20News%2C%20Friday%204%20December%202026%3A%20Pola-R-CHP%20beat%20R-CHOP%20mainly%20in%20one%20genetic%20subtype%20of%20DLBCL%20%7C%20Two%20DOAC%20anti-Xa%20assays%20agree%20overall%2C%20but%20not%20near%20the%20cut-offs%20https%3A%2F%2Frawgit.net%2Fabdulmannan1974%2Fblood-doctor-news%2Fmain%2Feditions%2F2026-12-04.html" target="_blank" rel="noopener">Share on WhatsApp</a>
+  <button type="button" class="btn" id="share-native" hidden>Share</button>
+</div>
+
+<section class="rail-row" aria-label="Tip of the day and In brief">
     <div class="tip-box"><h2>Practical tip of the day</h2><p>Febrile non-haemolytic reaction to platelets, plus a poor post-transfusion increment? Think of HLA antibodies. In this study, 12 of 19 HLA-alloimmunised patients with such a reaction (63%) were first found to have HLA-mediated platelet refractoriness through the reaction investigation.</p><p class="tip-cite">Pineda et al. Transfusion 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43127891/">PMID 43127891</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1111/trf.70490">DOI 10.1111/trf.70490</a></p></div>
     <div class="inbrief"><h2>In brief</h2>
-    <article class="brief"><h3>Daratumumab-VRd: better disease control, no cost to quality of life</h3><p class="cite">Sonneveld et al. Lancet Haematol 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43132067/">PMID 43132067</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/S2352-3026(26)00254-1">DOI 10.1016/S2352-3026(26)00254-1</a></p><p>Post-hoc analysis of PERSEUS (709 patients) and CEPHEUS (395 patients). Health-related quality of life improved similarly with DVRd and VRd, with no differences between groups. In PERSEUS at maintenance cycle 34, fewer patients on DVRd had clinically meaningful worsening of global health (16% vs 25%). Post hoc, open label.</p></article><article class="brief"><h3>Hydroxyurea in sickle cell anaemia: 20 mg/kg/day as a reference dose, not a ceiling</h3><p class="cite">Paasi et al. BMC Pediatr 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43127390/">PMID 43127390</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1186/s12887-026-07679-5">DOI 10.1186/s12887-026-07679-5</a></p><p>Dose-response meta-analysis. Predicted recurrent vaso-occlusive crises fell from 39.8 to 32.5 per 100 person-years between 20 and 28 mg/kg/day, with no plateau seen. Predicted annual severe or treatment-limiting neutropenia rose from 1.98% at 20 mg/kg/day to 5.63% at 22.5 mg/kg/day. The authors picked 20 mg/kg/day as a population reference dose and say higher doses may suit individual patients with monitoring.</p></article>
+    <article class="brief"><h3>Daratumumab-VRd: better disease control, no cost to quality of life</h3><p class="cite">Sonneveld et al. Lancet Haematol 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43132067/">PMID 43132067</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/S2352-3026(26)00254-1">DOI 10.1016/S2352-3026(26)00254-1</a></p><p>Post-hoc analysis of PERSEUS (709 patients) and CEPHEUS (395 patients). Health-related quality of life improved similarly with DVRd and VRd, with no differences between groups. In PERSEUS at maintenance cycle 34, fewer patients on DVRd had clinically meaningful worsening of global health (16% vs 25%). Post hoc, open label.</p></article><article class="brief"><h3>Local haemoglobin ranges could safely add more blood donors</h3><p class="cite">Charles et al. Transfus Med 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43120811/">PMID 43120811</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1111/tme.70137">DOI 10.1111/tme.70137</a></p><p>In Trinidad and Tobago, local haemoglobin reference intervals sat below the WHO donor cut-offs of 12.5 g/dL for women and 13.5 g/dL for men (lower limits 10.5 and 12.4 g/dL). After the largest centre moved to 11.5 and 12.5 g/dL, 607 extra units were collected over 12 months, a 9.4% rise, with 13 (2.1%) adverse events, none of them major. Single centre: do not change UK donor criteria on this alone.</p></article>
     </div>
-  </aside>
 </section>
 
 <section class="section" id="clinical" aria-labelledby="clin-h">
@@ -354,17 +434,8 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
 
 <section class="section" id="laboratory" aria-labelledby="lab-h">
   <div class="section-bar lab"><div class="line"></div><h2 id="lab-h">Laboratory haematology</h2><div class="line"></div></div>
-  <div class="cards">
-  <article class="story lab" id="p43114752">
-<p class="kicker lab">Laboratory · DOAC anti-Xa assays</p>
-<h3>Two DOAC anti-Xa assays agree overall, but not near the cut-offs</h3>
-<p class="cite">Lee et al. Blood Coagul Fibrinolysis 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43114752/">PMID 43114752</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1097/MBC.0000000000001477">DOI 10.1097/MBC.0000000000001477</a></p>
-<span class="label">Main take</span>
-<p class="take">Two chromogenic anti-Xa assays, BIOPHEN Heparin LRT and BIOPHEN DiXaI, were compared on 297 residual samples from patients on apixaban, edoxaban or rivaroxaban. Correlation was strong (Spearman 0.981 to 0.995). But LRT read higher than DiXaI for apixaban, by a median of 12.4 ng/mL. Classification concordance at 30 ng/mL was 94.6% for apixaban, 83.1% for edoxaban and 93.6% for rivaroxaban.</p>
-<span class="label">Practical tips</span>
-<ul class="tips"><li>Do not switch assays in the middle of following a patient on a DOAC, especially when the result sits near a decision threshold.</li><li>If your laboratory changes its DOAC anti-Xa assay, check agreement near 30 and 50 ng/mL on its own samples before reporting.</li><li>When a level near a threshold will decide on reversal, surgery or restarting treatment, read it with the timing of the last dose and the clinical picture.</li></ul>
-<p class="caution"><strong>Caution</strong> Single centre. The authors say the assays were not shown to be interchangeable and no assay-specific cut-offs were set.</p>
-</article><article class="story lab" id="p43127633">
+  <div class="cards two">
+  <article class="story lab" id="p43127633">
 <p class="kicker lab">Laboratory · HIT after cardiac surgery</p>
 <h3>After cardiac surgery, the LLL score separated HIT better than 4Ts</h3>
 <p class="cite">Strickland et al. J Cardiothorac Surg 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43127633/">PMID 43127633</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1186/s13019-026-04671-z">DOI 10.1186/s13019-026-04671-z</a></p>
@@ -387,8 +458,8 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
 </section>
 
 <section class="section" id="mcqs" aria-labelledby="mcq-h">
-  <div class="section-bar"><div class="line"></div><h2 id="mcq-h">Test yourself: 3 MCQs</h2><div class="line"></div></div>
-  <p class="section-intro">Single best answer. Tap an option. If JavaScript is off, use Show answer.</p>
+  <div class="section-bar"><div class="line"></div><h2 id="mcq-h">Test yourself: 4 MCQs</h2><div class="line"></div></div>
+  <p class="section-intro">Two clinical and two laboratory questions. Single best answer. Tap an option. If JavaScript is off, use Show answer.</p>
   <div class="mcq-grid">
   <article class="mcq" data-answer="B" data-qid="1">
 <p class="qnum" id="qn1">Question 1 &nbsp;·&nbsp; Clinical</p>
@@ -423,9 +494,28 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
 <p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/43122585/">PMID 43122585</a></p></div>
 </details>
 <button type="button" class="try-again" hidden>Try again</button>
+</article><article class="mcq lab" data-answer="B" data-qid="4">
+<p class="qnum" id="qn4">Question 4 &nbsp;·&nbsp; Laboratory</p>
+<h3 id="qt4">HIT scoring after cardiac surgery</h3>
+<p class="stem" id="qs4">A 68-year-old man is day 5 after coronary bypass. His platelet count has fallen and a PF4 immunoassay has been sent. While waiting for a serotonin release assay (SRA), which statement best reflects the comparison of 4Ts, HEP and LLL scores in 282 cardiac surgery patients?</p>
+<ol class="options" role="group" aria-labelledby="qs4"><li><button type="button" class="opt" data-key="A" aria-pressed="false"><span class="letter" aria-hidden="true">A</span><span class="opt-text">The 4Ts score clearly separated SRA-positive from SRA-negative patients</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="B" aria-pressed="false"><span class="letter" aria-hidden="true">B</span><span class="opt-text">The LLL score was higher in SRA-positive than SRA-negative patients (median 4 vs 2) and had the highest sensitivity (100%), but specificity was still only 39.6%</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="C" aria-pressed="false"><span class="letter" aria-hidden="true">C</span><span class="opt-text">All three scores had specificity above 80%</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="D" aria-pressed="false"><span class="letter" aria-hidden="true">D</span><span class="opt-text">The HEP score was 100% sensitive</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="E" aria-pressed="false"><span class="letter" aria-hidden="true">E</span><span class="opt-text">A high LLL score replaces the need for a functional assay</span><span class="mark" aria-hidden="true"></span></button></li></ol>
+<p class="mcq-live" aria-live="polite"></p>
+<details class="answer"><summary>Show answer</summary>
+<div class="ans-body"><p><span class="ans">Answer: B.</span> Only the LLL score differed significantly between SRA-positive and SRA-negative patients (median 4 vs 2, p<0.001). Sensitivity was 100% for LLL, 87.5% for 4Ts and 75.0% for HEP. Specificity was low for all three, and there were only 8 SRA-positive cases.</p>
+<p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/43127633/">PMID 43127633</a></p></div>
+</details>
+<button type="button" class="try-again" hidden>Try again</button>
 </article>
   </div>
   <p class="scoreline" id="mcq-score" aria-live="polite" hidden></p>
+</section>
+
+<section class="print-answers" aria-hidden="true">
+  <h2>MCQ answers</h2>
+  <div class="pa"><h3>Question 1 · Clinical. First-line treatment in DLBCL</h3><p><span class="ans">Answer: B.</span> The 5-year PFS advantage for Pola-R-CHP was confined to C5 (HR 0.37, p=0.002). Patients with C1 to C4 DLBCL had comparable PFS with either regimen.</p><p class="src">Source: PMID 43131212</p></div>
+<div class="pa"><h3>Question 2 · Laboratory. DOAC level near a decision threshold</h3><p><span class="ans">Answer: B.</span> Spearman correlation was 0.981 for apixaban, but the median LRT minus DiXaI difference was +12.4 ng/mL, and apixaban discordance at 30 and 50 ng/mL consistently reflected a higher LRT classification. Assay-specific cut-offs were not established.</p><p class="src">Source: PMID 43114752</p></div>
+<div class="pa"><h3>Question 3 · Clinical. Anticoagulation for left ventricular thrombus</h3><p><span class="ans">Answer: C.</span> At 1 year, resolution was 64.5% with DOACs vs 60% with warfarin, stroke or TIA 2.5% vs 2.5%, and major bleeding 2.5% vs 2.2%. Non-ischaemic cardiomyopathy was linked to faster resolution. The data are retrospective.</p><p class="src">Source: PMID 43122585</p></div>
+<div class="pa"><h3>Question 4 · Laboratory. HIT scoring after cardiac surgery</h3><p><span class="ans">Answer: B.</span> Only the LLL score differed significantly between SRA-positive and SRA-negative patients (median 4 vs 2, p<0.001). Sensitivity was 100% for LLL, 87.5% for 4Ts and 75.0% for HEP. Specificity was low for all three, and there were only 8 SRA-positive cases.</p><p class="src">Source: PMID 43127633</p></div>
 </section>
 
 <footer>
@@ -434,7 +524,6 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
   <p class="footer-note">Summaries are based on published abstracts and are for education. Check the full paper before changing practice.</p>
 </footer>
 </div>
-
 <script>
 (function(){
   var root=document.documentElement;
@@ -495,8 +584,19 @@ footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px 
       });
     }
   });
+  var nativeBtn=document.getElementById("share-native");
+  var wa=document.getElementById("share-wa");
+  var shareUrl="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/editions/2026-12-04.html";
+  var shareTitle="Blood Doctor News, Friday 4 December 2026";
+  var shareText="Blood Doctor News, Friday 4 December 2026: Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL | Two DOAC anti-Xa assays agree overall, but not near the cut-offs https://rawgit.net/abdulmannan1974/blood-doctor-news/main/editions/2026-12-04.html";
+  function openWa(){ if(wa) window.open(wa.href, "_blank", "noopener"); }
+  if(nativeBtn && navigator.share){
+    nativeBtn.hidden=false;
+    nativeBtn.addEventListener("click", function(){
+      navigator.share({ title: shareTitle, text: shareText, url: shareUrl }).catch(function(){ openWa(); });
+    });
+  }
 })();
 </script>
-
 </body>
 </html>
