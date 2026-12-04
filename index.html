@@ -2,612 +2,501 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blood Doctor News, Monday 30 November 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#7A1C24">
+<title>Blood Doctor News, Friday 4 December 2026</title>
+<meta name="description" content="Blood Doctor News, Friday 4 December 2026. Clinical and laboratory haematology stories with practical tips and three MCQs.">
+<meta property="og:title" content="Blood Doctor News, Friday 4 December 2026">
+<meta property="og:description" content="Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Blood Doctor News">
+<meta property="og:url" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/editions/2026-12-04.html">
+<meta property="og:image" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/og-2026-12-04.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Blood Doctor News, Friday 4 December 2026. Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blood Doctor News, Friday 4 December 2026">
+<meta name="twitter:description" content="Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL">
+<meta name="twitter:image" content="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/og-2026-12-04.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://rawgit.net/abdulmannan1974/blood-doctor-news/main/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,500..900;1,500..700&display=swap" rel="stylesheet">
 <style>
-html {
-  background: #F4EFE6;
+:root{
+  --maroon:#7A1C24; --drop:#C4122E; --ink:#161412; --muted:#4A443F;
+  --rule:#1C1816; --hair:#C3BBAD; --paper:#F4EFE6; --footer:#D2D0CC;
+  --tip-bg:#F1E4E2; --card:#FBF8F2; --lab:#2B4A5E; --ok:#24573A;
+  --pad:clamp(16px,4vw,56px); --maxw:1280px;
+  --serif:"Crimson Pro","Source Serif 4",Georgia,"Times New Roman",serif;
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
 }
-@media screen and (max-width: 1439px) {
-  html, body { width: 100%; overflow-x: auto; }
-  .page { margin: 0 auto; }
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
+body{
+  margin:0;background:#E6E0D5;color:var(--ink);
+  font-family:var(--serif);font-size:17.5px;line-height:1.5;font-weight:450;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  overflow-x:clip;
 }
+img,svg{max-width:100%}
+a{color:var(--maroon);text-underline-offset:2px;text-decoration-thickness:1px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--drop);outline-offset:2px;border-radius:2px}
+.page{
+  max-width:var(--maxw);margin:0 auto;background:var(--paper);
+  padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);
+  box-shadow:0 0 0 1px rgba(0,0,0,.04),0 8px 30px rgba(0,0,0,.08);
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--maroon);color:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:8px;top:8px}
 
-:root {
-  --maroon: #7A1C24;
-  --drop: #C4122E;
-  --ink: #161412;
-  --muted: #3F3A36;
-  --rule: #1C1816;
-  --hair: #B8B1A6;
-  --paper: #F4EFE6;
-  --footer: #D2D0CC;
-  --tip-bg: #F1E4E2;
-  --tip-rule: #7A1C24;
+/* Sticky section nav sits below the masthead at load, so the hero is fully visible */
+.topnav{
+  position:sticky;top:0;z-index:50;background:rgba(244,239,230,.96);
+  -webkit-backdrop-filter:saturate(1.2) blur(6px);backdrop-filter:saturate(1.2) blur(6px);
+  border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
 }
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-
-html, body {
-  background: var(--paper);
-  color: var(--ink);
-  width: 1400px;
-  margin: 0 auto;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
+.topnav::before{
+  content:"";position:absolute;left:0;right:0;bottom:100%;height:env(safe-area-inset-top);
+  background:rgba(244,239,230,.96);
 }
-
-body {
-  font-family: "Crimson Pro", "Source Serif Pro", "Times New Roman", serif;
-  font-weight: 450;
-  font-size: 17.5px;
-  line-height: 1.38;
+.topnav .inner{display:flex;align-items:center;gap:8px;padding:4px var(--pad);min-height:52px}
+.nav-brand{display:flex;align-items:center;gap:6px;font-family:var(--display);font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav-brand .drop{width:12px;height:18px}
+.nav-brand .news{font-weight:600;font-size:12px;letter-spacing:.28em;color:var(--maroon);text-transform:uppercase;margin-left:4px}
+.topnav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
+.topnav a.navlink{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;
+  padding:0 12px;font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent;
 }
-
-.page {
-  width: 1400px;
-  min-height: 100%;
-  background: var(--paper);
-}
+.topnav a.navlink:hover{border-bottom-color:var(--maroon);color:var(--maroon)}
 
 /* Masthead */
-.masthead {
-  padding: 10px 56px 0;
+.masthead{padding:14px var(--pad) 0}
+.rule-double{height:6px;border-top:3px solid var(--maroon);border-bottom:1px solid var(--maroon)}
+.rule-double.black{border-top-color:var(--rule);border-bottom-color:var(--rule)}
+.rule-single{border-top:1px solid var(--rule)}
+.wordmark{display:flex;align-items:center;justify-content:center;gap:clamp(6px,1.2vw,14px);padding:10px 0 2px;line-height:1}
+.wordmark .name{font-family:var(--display);font-weight:800;font-size:clamp(44px,8.4vw,92px);letter-spacing:-.02em;color:var(--ink);line-height:.9}
+.drop{width:clamp(24px,4.6vw,46px);height:auto;aspect-ratio:48/72;display:block;flex:0 0 auto}
+.wm-news{font-family:var(--display);font-weight:600;font-size:clamp(18px,2.4vw,28px);letter-spacing:.62em;text-indent:.62em;text-align:center;color:var(--maroon);text-transform:uppercase;padding:6px 0 10px;line-height:1}
+.dateline{
+  display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px 12px;white-space:nowrap;
+  padding:7px 0 6px;font-family:var(--display);font-weight:600;font-size:13px;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--ink);
 }
+.dateline .left{text-align:left}.dateline .center{text-align:center;letter-spacing:.12em}.dateline .right{text-align:right}
 
-.rule-double {
-  height: 5px;
-  border-top: 2.5px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
+.dateline-m{display:none;text-align:center;font-family:var(--display);font-weight:600;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;padding:8px 0 7px}
+.dateline-m span{white-space:nowrap;display:inline-block}
+@media (max-width:374px){.dateline-m .sep{display:none}}
+/* Lead + rail */
+.front{display:grid;grid-template-columns:minmax(0,1fr);gap:26px;padding:20px var(--pad) 8px}
+.kicker{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);margin:0 0 6px}
+.kicker.lab{color:var(--lab)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(30px,4.2vw,50px);line-height:1.06;letter-spacing:-.02em;margin:0 0 12px;color:var(--ink)}
+.standfirst{font-style:italic;font-weight:500;font-size:clamp(19px,2vw,23px);line-height:1.32;margin:0 0 12px}
+.cite{font-size:15px;font-style:italic;color:var(--muted);margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--hair);line-height:1.45}
+.cite a,.tip-cite a,.src a{font-style:normal;font-weight:600;white-space:nowrap;display:inline-block;padding:11px 2px;margin:-11px 0}
+.nav-brand{min-height:44px}
+.label{display:block;font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin:14px 0 4px}
+.lead-body p,.story p,.brief p{margin:0 0 9px}
+.lead-body p.opener::first-letter{font-family:var(--display);font-weight:800;float:left;font-size:3.4em;line-height:.78;padding:6px 8px 0 0;color:var(--maroon)}
+.tips{list-style:none;margin:0 0 6px;padding:0}
+.tips li{padding:0 0 6px 1.15em;position:relative;line-height:1.42}
+.tips li::before{content:"\2022";position:absolute;left:.1em;color:var(--maroon);font-weight:700}
+
+/* Figures */
+.figures{margin-top:18px;padding:14px 16px 14px;border:1px solid var(--rule);background:#EFE8DC}
+.figures h2{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--maroon);margin:0 0 10px}
+.fig-label{font-size:15.5px;font-style:italic;margin:0 0 8px!important}
+.fig-pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:8px;margin:0 0 10px;text-align:center}
+.fig-pair strong{display:block;font-family:var(--display);font-weight:800;font-size:clamp(28px,3.6vw,40px);line-height:1;letter-spacing:-.03em}
+.fig-pair span{display:block;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon);margin-top:5px}
+.fig-pair .vs{font-style:italic;font-size:14px;color:var(--muted);padding-bottom:20px}
+.figures .fig-note{font-size:15px;line-height:1.35;margin:0!important;text-align:center;color:var(--muted)}
+
+/* Caution */
+.caution{font-style:italic;margin:10px 0 0;padding:8px 12px;background:#EFEAE1;border-left:3px solid var(--hair)}
+.caution strong{font-family:var(--display);font-style:normal;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);margin-right:.35em}
+
+/* Rail */
+.rail{display:grid;gap:22px;align-content:start}
+.tip-box{background:var(--tip-bg);border-top:3px solid var(--maroon);border-bottom:3px solid var(--maroon);padding:14px 16px 16px}
+.tip-box h2{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);margin:0 0 8px}
+.tip-box p{margin:0;font-size:17.5px;line-height:1.4}
+.tip-box .tip-cite{font-size:14px;font-style:italic;color:var(--muted);margin-top:8px}
+.inbrief h2{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:-.01em;border-bottom:2.5px solid var(--rule);padding-bottom:5px;margin:0 0 2px}
+.brief{padding:12px 0 12px;border-bottom:1px solid var(--hair)}
+.brief:last-child{border-bottom:0}
+.brief h3{font-family:var(--display);font-weight:700;font-size:19px;line-height:1.18;margin:0 0 4px}
+.brief .cite{font-size:14px;border:0;padding:0;margin:0 0 6px}
+.brief p{font-size:17px;line-height:1.42}
+
+/* Sections */
+.section{padding:10px var(--pad) 6px}
+.section-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;margin:18px 0 18px}
+.section-bar .line{border-top:2.5px solid var(--rule)}
+.section-bar h2{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.4vw,26px);letter-spacing:.04em;color:var(--ink);margin:0;text-align:center}
+.section-bar.lab h2{color:var(--lab)}
+.section-bar.lab .line{border-top-color:var(--lab)}
+.section-intro{font-style:italic;color:var(--muted);margin:-8px 0 16px;text-align:center}
+
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.story{padding-top:10px;border-top:1px solid var(--rule);min-width:0;break-inside:avoid}
+.story.lab{border-top:3px solid var(--lab)}
+.story.clin{border-top:3px solid var(--maroon)}
+.story h3{font-family:var(--display);font-weight:700;font-size:clamp(21px,2vw,25px);line-height:1.15;letter-spacing:-.012em;margin:0 0 6px}
+.story .cite{font-size:14.5px;margin:0 0 6px;padding:0;border:0}
+.story p,.story .tips li{font-size:17.5px;line-height:1.46}
+
+/* MCQs */
+.mcq-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.mcq{background:var(--card);border:1px solid var(--hair);border-top:4px solid var(--maroon);padding:16px 16px 12px;min-width:0;break-inside:avoid}
+.mcq.lab{border-top-color:var(--lab)}
+.mcq .qnum{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon)}
+.mcq.lab .qnum{color:var(--lab)}
+.mcq h3{font-family:var(--display);font-weight:700;font-size:20px;line-height:1.2;margin:4px 0 8px}
+.mcq .stem{margin:0 0 10px}
+ol.options{list-style:none;margin:0 0 6px;padding:0}
+ol.options li{margin:0;padding:0;border-top:1px dotted var(--hair)}
+button.opt{
+  display:flex;align-items:flex-start;gap:10px;width:100%;min-height:44px;
+  margin:0;padding:8px 6px;border:0;background:transparent;color:inherit;
+  font:inherit;text-align:left;cursor:pointer;border-radius:4px;
 }
-
-.rule-double.maroon {
-  border-top-color: var(--maroon);
-  border-bottom-color: var(--maroon);
+button.opt:hover{background:#EFE8DC}
+button.opt:focus-visible{outline:3px solid var(--drop);outline-offset:2px}
+button.opt .letter{
+  flex:0 0 1.6em;width:1.6em;height:1.6em;margin-top:1px;line-height:1.5em;text-align:center;
+  font-family:var(--display);font-weight:700;font-size:.9em;border:1px solid var(--rule);border-radius:50%;
 }
-
-.rule-single {
-  height: 0;
-  border-top: 1px solid var(--rule);
+button.opt .opt-text{flex:1 1 auto;padding-top:2px}
+button.opt .mark{flex:0 0 1.4em;font-size:1.15em;line-height:1.4;text-align:center;font-weight:700}
+button.opt.correct{background:#E6F0EA;box-shadow:inset 0 0 0 1.5px var(--ok)}
+button.opt.correct .letter{border-color:var(--ok);background:var(--ok);color:#fff}
+button.opt.correct .mark{color:var(--ok)}
+button.opt.correct .mark::after{content:"\2713"}
+button.opt.wrong{background:#F6E6E6;box-shadow:inset 0 0 0 1.5px var(--drop)}
+button.opt.wrong .letter{border-color:var(--drop);background:var(--drop);color:#fff}
+button.opt.wrong .mark{color:var(--drop)}
+button.opt.wrong .mark::after{content:"\2717"}
+button.opt:disabled{cursor:default}
+button.opt:disabled:not(.correct):not(.wrong):hover{background:transparent}
+.mcq-live{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+details.answer{margin-top:8px;border-top:1px solid var(--hair)}
+details.answer summary{
+  cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 0;
+  font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);
 }
-
-.wordmark {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  padding: 4px 0 0;
-  line-height: 1;
+details.answer summary::-webkit-details-marker{display:none}
+details.answer summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border:1.5px solid var(--maroon);border-radius:50%;font-size:18px;line-height:1}
+details.answer[open] summary::before{content:"\2212"}
+.ans-body{padding:2px 0 8px}
+.ans-body .ans{font-weight:700}
+.ans-body .src{font-size:14.5px;font-style:italic;color:var(--muted);margin-top:6px}
+.try-again{
+  display:none;align-items:center;justify-content:center;min-height:44px;margin:4px 0 2px;padding:0 14px;
+  border:1.5px solid var(--maroon);background:transparent;color:var(--maroon);border-radius:4px;cursor:pointer;
+  font-family:var(--display);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
 }
-
-.wordmark .name {
-  font-family: "Playfair Display", "Times New Roman", serif;
-  font-weight: 800;
-  font-size: 86px;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-  line-height: 0.9;
+.try-again:focus-visible{outline:3px solid var(--drop);outline-offset:2px}
+.scoreline{
+  display:none;margin:18px 0 0;padding:10px 0 0;border-top:1px solid var(--hair);text-align:center;
+  font-family:var(--display);font-weight:700;font-size:18px;
 }
-
-.drop {
-  width: 42px;
-  height: 62px;
-  display: block;
-  flex: 0 0 auto;
-  margin: 4px 2px 0;
-}
-
-.drop.sm {
-  width: 13px;
-  height: 19px;
-  display: inline-block;
-  vertical-align: -3px;
-  margin: 0 3px;
-}
-
-.drop.footer-drop {
-  width: 16px;
-  height: 24px;
-  display: inline-block;
-  vertical-align: -5px;
-  margin: 0 5px;
-}
-
-.wm-news {
-  font-family: "Playfair Display", "Times New Roman", serif;
-  font-weight: 600;
-  font-size: 28px;
-  letter-spacing: 0.62em;
-  text-indent: 0.62em;
-  text-align: center;
-  color: var(--maroon);
-  text-transform: uppercase;
-  padding: 0 0 6px;
-  line-height: 1;
-}
-
-.dateline {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  padding: 6px 0 5px;
-  font-family: "Playfair Display", "Times New Roman", serif;
-  font-weight: 600;
-  font-size: 13px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-
-.dateline .left { text-align: left; }
-.dateline .center { text-align: center; letter-spacing: 0.12em; }
-.dateline .right { text-align: right; }
-
-/* Front page block */
-.front {
-  display: grid;
-  grid-template-columns: 1fr 400px;
-  grid-template-rows: auto auto;
-  gap: 14px 36px;
-  padding: 14px 56px 8px;
-  align-items: stretch;
-}
-.lead { grid-column: 1; grid-row: 1; }
-.rail { grid-column: 2; grid-row: 1 / span 2; }
-.under-lead {
-  grid-column: 1;
-  grid-row: 2;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 22px 28px;
-  align-items: start;
-}
-
-.kicker {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 11.5px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--maroon);
-  margin-bottom: 6px;
-}
-
-h1 {
-  font-family: "Playfair Display", "Times New Roman", serif;
-  font-weight: 800;
-  font-size: 46px;
-  line-height: 1.04;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-  margin: 0 0 10px;
-}
-
-.standfirst {
-  font-family: "Crimson Pro", serif;
-  font-style: italic;
-  font-weight: 500;
-  font-size: 22px;
-  line-height: 1.28;
-  color: var(--ink);
-  margin: 0 0 10px;
-}
-
-.cite {
-  font-family: "Crimson Pro", serif;
-  font-size: 14.5px;
-  font-style: italic;
-  color: var(--muted);
-  margin: 0 0 14px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--hair);
-}
-
-.label {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 12px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--maroon);
-  display: block;
-  margin: 13px 0 4px;
-}
-
-.lead-body p,
-.story p,
-.brief p {
-  margin: 0 0 9px;
-}
-
-.lead-body p.take,
-.story p.take,
-.brief p.take {
-  margin-bottom: 2px;
-}
-
-.tips {
-  list-style: none;
-  margin: 0 0 6px;
-  padding: 0;
-}
-
-.tips li {
-  padding: 0 0 5px 1.15em;
-  position: relative;
-  line-height: 1.35;
-}
-
-.tips li::before {
-  content: "•";
-  position: absolute;
-  left: 0.15em;
-  color: var(--maroon);
-  font-weight: 700;
-}
-
-.caution {
-  font-style: italic;
-  color: var(--ink);
-  margin: 8px 0 0;
-}
-
-.caution strong {
-  font-family: "Playfair Display", serif;
-  font-style: normal;
-  font-weight: 700;
-  font-size: 12px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--maroon);
-  margin-right: 0.35em;
-}
-
-/* drop cap */
-.lead-body p.opener::first-letter {
-  font-family: "Playfair Display", serif;
-  font-weight: 800;
-  font-style: normal;
-  float: left;
-  font-size: 62px;
-  line-height: 0.78;
-  padding: 6px 8px 0 0;
-  color: var(--maroon);
-}
-
-/* Sidebar */
-.rail {
-  border-left: 1px solid var(--rule);
-  padding-left: 28px;
-}
-
-.tip-box {
-  background: var(--tip-bg);
-  border-top: 3px solid var(--maroon);
-  border-bottom: 3px solid var(--maroon);
-  padding: 14px 16px 16px;
-  margin-bottom: 22px;
-}
-
-.tip-box h2 {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 13px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--maroon);
-  margin-bottom: 8px;
-}
-
-.tip-box p {
-  font-size: 17px;
-  line-height: 1.32;
-  margin: 0;
-}
-
-.tip-box .tip-cite {
-  font-size: 13.5px;
-  font-style: italic;
-  color: var(--muted);
-  margin-top: 8px;
-}
-
-.inbrief h2 {
-  font-family: "Playfair Display", serif;
-  font-weight: 800;
-  font-size: 28px;
-  letter-spacing: -0.01em;
-  border-bottom: 2.5px solid var(--rule);
-  padding-bottom: 5px;
-  margin-bottom: 4px;
-}
-
-.brief {
-  padding: 12px 0 11px;
-  border-bottom: 1px solid var(--hair);
-}
-
-.brief:last-child { border-bottom: 0; }
-
-.brief h3 {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 19.5px;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
-  margin: 0 0 4px;
-}
-
-.brief .cite {
-  font-size: 13.5px;
-  border: 0;
-  padding: 0;
-  margin: 0 0 6px;
-}
-
-.brief p { font-size: 16.5px; line-height: 1.34; margin: 0 0 6px; }
-.brief .tips li { font-size: 16.5px; padding-bottom: 3px; }
-.brief .caution { font-size: 16px; margin-top: 4px; }
-
-/* Remaining stories */
-.inside {
-  padding: 6px 56px 28px;
-}
-
-.section-bar {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 16px;
-  margin: 10px 0 20px;
-}
-
-.section-bar .line {
-  height: 0;
-  border-top: 2.5px solid var(--rule);
-}
-
-.section-bar h2 {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 13px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--ink);
-  white-space: nowrap;
-}
-
-.grid3 {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 22px 28px;
-}
-.grid2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 22px 28px;
-  margin-bottom: 22px;
-}
-
-.story {
-  padding-top: 10px;
-  border-top: 1px solid var(--rule);
-  break-inside: avoid;
-}
-
-.story.span2 {
-  grid-column: span 2;
-}
-
-.story h3 {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1.12;
-  letter-spacing: -0.015em;
-  margin: 0 0 6px;
-}
-
-.story .cite {
-  font-size: 14px;
-  margin: 0 0 8px;
-  padding: 0;
-  border: 0;
-}
-
-.story p,
-.story .tips li {
-  font-size: 16.5px;
-  line-height: 1.35;
-}
+html.js .try-again{display:inline-flex}
+html.js .try-again[hidden]{display:none}
+html.js .scoreline{display:block}
+html.js .scoreline[hidden]{display:none}
+html.js details.answer:not([open]){display:none}
+html.js details.answer[open] summary{display:none}
 
 /* Footer */
+footer{background:var(--footer);border-top:2.5px solid var(--rule);padding:22px var(--pad) calc(24px + env(safe-area-inset-bottom));text-align:center;margin-top:26px}
+.footer-title{font-family:var(--display);font-weight:700;font-size:22px;color:var(--maroon);line-height:1;margin-bottom:8px}
+.drop.footer-drop{width:16px;height:24px;display:inline-block;vertical-align:-5px;margin:0 5px}
+.brand-line{font-family:var(--display);font-weight:500;font-size:15px;color:#000;letter-spacing:.01em}
+.drop.sm{width:9px;height:13px;display:inline-block;vertical-align:-1px;margin:0 4px}
+.footer-note{font-size:14px;font-style:italic;color:var(--muted);margin-top:8px}
 
-.figures {
-  margin-top: 18px;
-  padding: 14px 18px 16px;
-  border: 1px solid var(--rule);
-  background: #EFE8DC;
+/* Tablet: 2 columns */
+@media (min-width:700px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 30px}
+  .mcq-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 26px}
+  .rail{grid-template-columns:1fr 1fr;gap:26px}
 }
-.figures h2 {
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 12px;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--maroon);
-  margin: 0 0 8px;
+/* Desktop: lead + rail, newspaper columns */
+@media (min-width:1024px){
+  body{font-size:17.5px}
+  .front{grid-template-columns:minmax(0,2.05fr) minmax(0,1fr);gap:34px}
+  .lead{padding-right:6px}
+  .rail{grid-template-columns:1fr;border-left:1px solid var(--rule);padding-left:28px}
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 30px}
+  .cards.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mcq-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 26px}
 }
-.fig-label {
-  font-size: 15.5px;
-  font-style: italic;
-  margin: 0 0 8px !important;
-  color: var(--ink);
+@media (max-width:760px){
+  .dateline{display:none}
+  .dateline-m{display:block}
 }
-.fig-pair {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: end;
-  gap: 8px;
-  margin: 0 0 8px;
-  text-align: center;
+/* Small phones */
+@media (max-width:420px){
+  body{font-size:17px}
+  .nav-brand{font-size:16px;gap:4px}
+  .topnav .inner{gap:2px}
+  .nav-brand .news{display:none}
+  .topnav a.navlink{padding:0 9px;font-size:13px;letter-spacing:.03em}
 }
-.fig-pair strong {
-  display: block;
-  font-family: "Playfair Display", serif;
-  font-weight: 800;
-  font-size: 36px;
-  line-height: 1;
-  letter-spacing: -0.03em;
-  color: var(--ink);
+@media (max-width:374px){
+  .nav-brand .drop{display:none}
+  .topnav a.navlink{padding:0 7px}
+  .wordmark .name{font-size:clamp(40px,13vw,56px)}
 }
-.fig-pair span {
-  display: block;
-  font-family: "Playfair Display", serif;
-  font-weight: 600;
-  font-size: 11.5px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--maroon);
-  margin-top: 4px;
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
 }
-.fig-pair .vs {
-  font-style: italic;
-  font-size: 14px;
-  color: var(--muted);
-  padding-bottom: 18px;
+@media print{
+  body{background:#fff;font-size:11.5pt}
+  .page{box-shadow:none;max-width:none}
+  .topnav,.skip,.try-again,.scoreline{display:none}
+  .story,.brief,.mcq,.figures,.tip-box{break-inside:avoid}
+  html.js details.answer,details.answer{display:block}
+  details.answer::details-content{content-visibility:visible;display:block;height:auto}
+  details.answer summary{display:none}
+  a{color:inherit;text-decoration:none}
+  .cards,.mcq-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-.figures .fig-note {
-  font-size: 15.5px;
-  line-height: 1.3;
-  margin: 0 !important;
-  text-align: center;
-}
-.story.span3 { grid-column: span 3; }
-.itp-grid {
-  display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  gap: 8px 36px;
-  align-items: start;
-}
-.section-bar { margin: 4px 0 28px; }
-footer {
-  border-top: 2.5px solid var(--rule);
-}
-
-footer {
-  background: var(--footer);
-  padding: 22px 56px 24px;
-  text-align: center;
-}
-
-.footer-title {
-  font-family: "Playfair Display", "Times New Roman", serif;
-  font-weight: 700;
-  font-size: 22px;
-  color: var(--maroon);
-  letter-spacing: 0.02em;
-  line-height: 1;
-  margin-bottom: 8px;
-}
-
-.brand-line {
-  font-family: "Playfair Display", "Times New Roman", serif;
-  font-weight: 500;
-  font-size: 15px;
-  color: #000000;
-  letter-spacing: 0.01em;
-}
-
-.brand-line .drop.sm {
-  width: 9px;
-  height: 13px;
-  vertical-align: -1px;
-  margin: 0 4px;
-}
-
-.zot { margin-top: 30px; }
-.zot-box { border: 1px solid var(--rule); background: #EFE8DC; padding: 14px 20px 14px; font-size: 17px; }
-.zot-box p { margin: 0; }
-.zot-box .zmeta { font-size: 14.5px; font-style: italic; color: var(--muted); margin-top: 6px; }
-.grid2.last { margin-bottom: 0; }
-.brief.short p.take { margin-bottom: 0; }
 </style>
 </head>
 <body>
-<div class="page">
+<a class="skip" href="#lead">Skip to the lead story</a>
+<div class="page" id="top">
 <header class="masthead">
-  <div class="rule-double maroon"></div>
+  <div class="rule-double"></div>
   <div class="wordmark"><span class="name">Blood</span><svg class="drop" viewBox="0 0 48 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="#C4122E" d="M24 2C24 2 5.5 27.5 5.5 46.2c0 10.6 8.2 19.3 18.5 19.3s18.5-8.7 18.5-19.3C42.5 27.5 24 2 24 2z"/><path fill="#ffffff" opacity="0.28" d="M16.8 42.5c-1.4-8.4 3.6-19.2 7.4-27.2 2.8 6.6 7.4 16.8 6.2 26.2-1.6 5.6-9.4 7.2-13.6 1z"/></svg><span class="name">Doctor</span></div>
   <div class="wm-news">News</div>
-  <div class="rule-double"></div>
-  <div class="dateline"><span class="left">Clinical haematology</span><span class="center">Monday 30 November 2026</span><span class="right">Papers of 27 to 30 Nov</span></div>
+  <div class="rule-double black"></div>
+  <div class="dateline"><span class="left">Clinical and laboratory haematology</span><span class="center">Friday 4 December 2026</span><span class="right">Papers to 3 Dec</span></div>
+  <div class="dateline-m"><span>Friday 4 December 2026</span><span class="sep">&nbsp;·&nbsp;</span><span>Papers to 3 Dec</span></div>
   <div class="rule-single"></div>
 </header>
-<section class="front">
+<nav class="topnav" aria-label="Sections">
+  <div class="inner">
+    <a class="nav-brand" href="#top">Blood<svg class="drop sm" viewBox="0 0 48 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="#C4122E" d="M24 2C24 2 5.5 27.5 5.5 46.2c0 10.6 8.2 19.3 18.5 19.3s18.5-8.7 18.5-19.3C42.5 27.5 24 2 24 2z"/><path fill="#ffffff" opacity="0.28" d="M16.8 42.5c-1.4-8.4 3.6-19.2 7.4-27.2 2.8 6.6 7.4 16.8 6.2 26.2-1.6 5.6-9.4 7.2-13.6 1z"/></svg>Doctor <span class="news">News</span></a>
+    <ul>
+      <li><a class="navlink" href="#clinical">Clinical</a></li>
+      <li><a class="navlink" href="#laboratory">Lab</a></li>
+      <li><a class="navlink" href="#mcqs">MCQs</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="front" id="lead" aria-labelledby="lead-h">
   <article class="lead">
-    <p class="kicker">Atrial fibrillation · anticoagulation</p>
-    <h1>DOACs still beat warfarin when patients are also on aspirin</h1>
-    <p class="standfirst">Pooled patient data from four large trials show the DOAC advantage holds with or without an antiplatelet. The bigger message is that the antiplatelet itself carries a bleeding cost.</p>
-    <p class="cite">Monguillon et al. J Am Heart Assoc 2026. PMID 43102007</p>
+    <p class="kicker">Lymphoma · POLARIX genetic substudy</p>
+    <h1 id="lead-h">Pola-R-CHP beat R-CHOP mainly in one genetic subtype of DLBCL</h1>
+    <p class="standfirst">In a genetic substudy of POLARIX, the gain from polatuzumab vedotin was large in the C5 subtype and absent in subtypes C1 to C4.</p>
+    <p class="cite">Calabretta et al. Blood 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43131212/">PMID 43131212</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1182/blood.2026035571">DOI 10.1182/blood.2026035571</a></p>
     <div class="lead-body">
-      <p class="opener">COMBINE-AF pooled individual patient data from four randomised trials of standard-dose DOACs versus warfarin in atrial fibrillation: 57,598 patients in all. About a third (19,774, 34.3%) were taking an antiplatelet at baseline, more than 90% of them aspirin alone, at the treating doctor's discretion.</p><p>Compared with warfarin, a DOAC cut stroke or systemic embolism to a similar degree without an antiplatelet (HR 0.85, 95% CI 0.76 to 0.95) and with one (HR 0.77, 95% CI 0.66 to 0.89). Major bleeding fell by a similar amount in both groups (HR 0.85 and 0.88). Patients on an antiplatelet had more major bleeding whichever drug they were randomised to (adjusted HR 1.38, 95% CI 1.28 to 1.48).</p>
-      <span class="label">Main take</span><p class="take">Taking aspirin is no reason to choose warfarin over a DOAC. A DOAC reduced stroke, major, fatal and intracranial bleeding whether or not an antiplatelet was given. But the antiplatelet added 38% more major bleeding, and gastrointestinal bleeding rose on DOACs, especially in older patients on aspirin.</p>
-      <span class="label">Practical tips</span><ul class="tips"><li>At every anticoagulation review, ask why the patient is on aspirin. Stop it unless there is a clear current indication, such as a recent coronary stent.</li><li>If an antiplatelet must continue alongside a DOAC in an older patient, think about gastric protection and check haemoglobin.</li><li>Use this to answer the common question from cardiology or primary care: concurrent aspirin does not make warfarin the safer choice.</li></ul>
-      <p class="caution"><strong>Caution</strong> Antiplatelet use was not randomised, so the extra bleeding with aspirin is an association, not a measured effect.</p>
-      <aside class="figures">
-        <h2>The figures</h2>
-        <p class="fig-label">DOAC versus warfarin, hazard ratio for stroke or systemic embolism</p>
-        <div class="fig-pair"><div><strong>0.85</strong><span>No antiplatelet</span></div><div class="vs">and</div><div><strong>0.77</strong><span>On antiplatelet</span></div></div>
-        <p class="fig-label">DOAC versus warfarin, hazard ratio for major bleeding</p>
-        <div class="fig-pair"><div><strong>0.85</strong><span>No antiplatelet</span></div><div class="vs">and</div><div><strong>0.88</strong><span>On antiplatelet</span></div></div>
-        <p class="fig-note">Interaction P = 0.27 and 0.64 &nbsp;·&nbsp; 57,598 patients, 4 trials &nbsp;·&nbsp; Antiplatelet use itself: major bleeding HRadj 1.38</p>
-      </aside>
+      <p class="opener">POLARIX showed that Pola-R-CHP prolonged progression-free survival (PFS) compared with R-CHOP in newly diagnosed, intermediate- to high-risk diffuse large B-cell lymphoma (DLBCL). This analysis asked whether that benefit is spread evenly. The authors genotyped all available diagnostic biopsies from POLARIX by whole exome sequencing and sorted them into five genetic subtypes, C1 to C5, using their DLBclass classifier.</p>
+      <span class="label">Main take</span>
+      <p class="take">In C5 DLBCL, a high-risk subtype with frequent CD79B and MYD88<sup>L265P</sup> mutations, 5-year PFS was 70.4% with Pola-R-CHP against 40.7% with R-CHOP (HR 0.37, p=0.002). The difference held after adjustment for clinical variables and cell of origin. In subtypes C1 to C4, PFS was similar with the two regimens.</p>
+      <span class="label">Practical tips</span>
+      <ul class="tips"><li>The polatuzumab benefit in POLARIX looks concentrated in one genetic group, not shared by all DLBCL.</li><li>C5 overlaps with the ABC, MCD and MYD88/CD79B-mutated biology. If your centre already reports MYD88<sup>L265P</sup> and CD79B mutations, those results may flag patients most likely to gain from Pola-R-CHP.</li><li>Do not use this to withhold polatuzumab from C1 to C4 patients. DLBclass is a research classifier, and this is a retrospective substudy of one trial.</li></ul>
+      <p class="caution"><strong>Caution</strong> Retrospective substudy. The abstract gives no subtype numbers or confidence interval, and DLBclass is not a routine test in most laboratories.</p>
+      <aside class="figures" aria-label="Key figures">
+<h2>The figures</h2>
+<p class="fig-label">5-year PFS in C5 DLBCL (POLARIX)</p>
+<div class="fig-pair"><div><strong>70.4%</strong><span>Pola-R-CHP</span></div><div class="vs">vs</div><div><strong>40.7%</strong><span>R-CHOP</span></div></div>
+<p class="fig-note">HR 0.37, p=0.002 &nbsp;·&nbsp; C1 to C4: PFS comparable between regimens</p>
+</aside>
     </div>
   </article>
-  <aside class="rail">
-    <div class="tip-box"><h2>Practical tip of the day</h2><p>Do not compare anticardiolipin or anti-beta-2-glycoprotein-I results from two different analysers. In one centre, two platforms disagreed in 67% of patients tested on both. Repeat confirmation testing on the same platform, and say on the report which one was used.</p><p class="tip-cite">Wang and Lai. Res Pract Thromb Haemost 2026. PMID 43106872</p></div>
+  <aside class="rail" aria-label="Tip of the day and In brief">
+    <div class="tip-box"><h2>Practical tip of the day</h2><p>Febrile non-haemolytic reaction to platelets, plus a poor post-transfusion increment? Think of HLA antibodies. In this study, 12 of 19 HLA-alloimmunised patients with such a reaction (63%) were first found to have HLA-mediated platelet refractoriness through the reaction investigation.</p><p class="tip-cite">Pineda et al. Transfusion 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43127891/">PMID 43127891</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1111/trf.70490">DOI 10.1111/trf.70490</a></p></div>
     <div class="inbrief"><h2>In brief</h2>
-    <article class="brief short"><h3>Factor XIa inhibitors and stroke: a meta-analysis</h3><p class="cite">Ahmed et al. Brain Behav 2026. PMID 43102870</p><p class="take">Five randomised trials (18,857 people), including OCEANIC-STROKE: any stroke RR 0.77 (95% CI 0.68 to 0.87), with no clear rise in major bleeding (RR 1.10, 95% CI 0.89 to 1.37). Horizon scanning only, as the trials pooled different drugs and settings.</p></article>
-<article class="brief short"><h3>US consensus guidance on iron disorders</h3><p class="cite">Martens et al. Am J Hematol 2026. PMID 43099777</p><p class="take">Algorithms for iron deficiency, raised ferritin, genetic testing, MRI iron quantification, infusion reactions, phlebotomy and chelation. Notes the new boxed warning on severe and prolonged low phosphate with ferric carboxymaltose.</p></article>
-<article class="brief short"><h3>Young adults with bowel cancer have the highest relative clot risk</h3><p class="cite">Sarkar et al. Res Pract Thromb Haemost 2026. PMID 43107034</p><p class="take">In a TriNetX cohort of 469,805 adults with colorectal cancer, those aged 18 to 50 had the highest relative risk at 6 months: RR 6.38 for DVT and 10.32 for PE against matched controls. Risk was higher with metastases and bevacizumab.</p></article>
-<article class="brief short"><h3>VTE after a stroke can still be a sign of hidden cancer</h3><p class="cite">Rosenkrantz et al. Res Pract Thromb Haemost 2026. PMID 43106886</p><p class="take">In 8,712 Danish patients with first VTE and previous stroke, 5.0% had a cancer diagnosed within a year (SIR 3.35). Do not put the clot down to immobility alone without a basic cancer check.</p></article>
-<article class="brief short"><h3>Linezolid in advanced liver disease: platelets fall, bleeding does not clearly rise</h3><p class="cite">J Thromb Haemost 2026. PMID 43103494</p><p class="take">In 246 Vienna ICU admissions, platelet nadir was 36 versus 55.5 × 10⁹/L with linezolid, but there was no independent link with bleeding after matching (OR 1.24, 95% CI 0.69 to 2.25). Small and retrospective.</p></article>
-<article class="brief short"><h3>Rondaptivon pegol around procedures in type 2B VWD</h3><p class="cite">Moser et al. Res Pract Thromb Haemost 2026. PMID 43106975</p><p class="take">Case reports of the VWF-targeting aptamer BT200 used around procedures in thrombocytopenic type 2B VWD. One author is affiliated with the developer, Band Therapeutics.</p></article>
-<article class="brief short"><h3>AI autoverification for coagulation results</h3><p class="cite">Diao et al. Thromb Haemost 2026. PMID 43107666</p><p class="take">One Chinese laboratory: 86 rules plus image checks for haemolysis, icterus and lipaemia. Autoverification matched manual review (PPV 99.3%, NPV 100%) and cut post-analytical turnaround from 57.6 to 37.5 minutes.</p></article>
-
+    <article class="brief"><h3>Daratumumab-VRd: better disease control, no cost to quality of life</h3><p class="cite">Sonneveld et al. Lancet Haematol 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43132067/">PMID 43132067</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/S2352-3026(26)00254-1">DOI 10.1016/S2352-3026(26)00254-1</a></p><p>Post-hoc analysis of PERSEUS (709 patients) and CEPHEUS (395 patients). Health-related quality of life improved similarly with DVRd and VRd, with no differences between groups. In PERSEUS at maintenance cycle 34, fewer patients on DVRd had clinically meaningful worsening of global health (16% vs 25%). Post hoc, open label.</p></article><article class="brief"><h3>Hydroxyurea in sickle cell anaemia: 20 mg/kg/day as a reference dose, not a ceiling</h3><p class="cite">Paasi et al. BMC Pediatr 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43127390/">PMID 43127390</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1186/s12887-026-07679-5">DOI 10.1186/s12887-026-07679-5</a></p><p>Dose-response meta-analysis. Predicted recurrent vaso-occlusive crises fell from 39.8 to 32.5 per 100 person-years between 20 and 28 mg/kg/day, with no plateau seen. Predicted annual severe or treatment-limiting neutropenia rose from 1.98% at 20 mg/kg/day to 5.63% at 22.5 mg/kg/day. The authors picked 20 mg/kg/day as a population reference dose and say higher doses may suit individual patients with monitoring.</p></article>
     </div>
   </aside>
-  <div class="under-lead">
-  <article class="story"><p class="kicker">Neurosurgical thromboprophylaxis</p><h3>Heparin at 12 hours after brain tumour surgery brought bleeds without fewer clots</h3><p class="cite">Fakih et al. Clin Neurol Neurosurg 2026. PMID 43103373</p><span class="label">Main take</span><p class="take">In a 201-patient single-centre randomised trial, starting subcutaneous heparin 5,000 units every 8 hours at 12 rather than 24 hours did not reduce VTE (12.2% versus 15.5%). Intracranial haemorrhage occurred only in the 12-hour group (11.2% versus 0%).</p><span class="label">Practical tips</span><ul class="tips"><li>When neurosurgery asks, around 24 hours after elective tumour resection is the safer default start for heparin, with mechanical prophylaxis as used in the trial.</li><li>All seven pulmonary emboli, three of them fatal, were in the 12-hour group. Earlier did not mean better protection.</li><li>Age, a new motor deficit after surgery and long operating time predicted VTE. These patients need close watching.</li></ul><p class="caution"><strong>Caution</strong> Single centre, open label, and not large enough to settle the question.</p></article>
-<article class="story"><p class="kicker">Laboratory · antiphospholipid syndrome</p><h3>Two antibody platforms, two different answers in APS</h3><p class="cite">Wang and Lai. Res Pract Thromb Haemost 2026. PMID 43106872</p><span class="label">Main take</span><p class="take">Of 168 patients tested for anticardiolipin and anti-beta-2-glycoprotein-I on both ELiA and BioPlex, 113 (67%) had discordant results. The difference changed APS classification or carrier status in 14% and triple-positive status in 20%.</p><span class="label">Practical tips</span><ul class="tips"><li>Ask your laboratory which platform it uses, and do not mix platforms when confirming persistence at 12 weeks.</li><li>Weigh lupus anticoagulant results heavily: patients positive for lupus anticoagulant were much less likely to have discordant solid-phase results (OR 0.09).</li><li>Before calling someone triple positive and committing them to warfarin, check that all results came from the same platform.</li></ul><p class="caution"><strong>Caution</strong> Single centre, and only 54 patients were tested on both platforms within 24 hours.</p></article>
+</section>
 
+<section class="section" id="clinical" aria-labelledby="clin-h">
+  <div class="section-bar"><div class="line"></div><h2 id="clin-h">Clinical haematology</h2><div class="line"></div></div>
+  <div class="cards two">
+  <article class="story clin" id="p43122585">
+<p class="kicker">Thrombosis · left ventricular thrombus</p>
+<h3>DOACs matched warfarin for left ventricular thrombus</h3>
+<p class="cite">Allam et al. Clin Cardiol 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43122585/">PMID 43122585</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1002/clc.70551">DOI 10.1002/clc.70551</a></p>
+<span class="label">Main take</span>
+<p class="take">In 529 patients with newly diagnosed left ventricular thrombus at Mayo Clinic sites, 121 received a DOAC (mostly apixaban, 84.3%) and 408 warfarin. At 1 year there was no difference in thrombus resolution (64.5% vs 60%), all-cause mortality (7.4% vs 9.1%), stroke or TIA (2.5% vs 2.5%) or major bleeding (2.5% vs 2.2%).</p>
+<span class="label">Practical tips</span>
+<ul class="tips"><li>A DOAC is a reasonable alternative to warfarin for left ventricular thrombus, which fits what many clinicians already do.</li><li>Plan a follow-up echocardiogram. Resolution at 1 year was only about 60% in both groups, so confirm clearance before stopping anticoagulation.</li><li>Non-ischaemic cardiomyopathy was linked to faster resolution than ischaemic cardiomyopathy (HR 1.89, 95% CI 1.51 to 2.37).</li></ul>
+<p class="caution"><strong>Caution</strong> Retrospective, and only 121 patients were on a DOAC, so a modest difference could be missed.</p>
+</article><article class="story clin" id="p43132308">
+<p class="kicker">Thrombosis · contraception</p>
+<h3>Natural oestrogen pills still raise clot risk</h3>
+<p class="cite">Obern et al. Am J Obstet Gynecol 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43132308/">PMID 43132308</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1016/j.ajog.2026.11.035">DOI 10.1016/j.ajog.2026.11.035</a></p>
+<span class="label">Main take</span>
+<p class="take">In 2.59 million Swedish women aged 15 to 49, followed over 30.6 million woman-years, VTE incidence was 5.66 per 10,000 woman-years. Against non-users, VTE risk rose 84% with ethinylestradiol-levonorgestrel (aIRR 1.84, 95% CI 1.67 to 2.03), 51% with combined pills containing natural oestrogens (aIRR 1.51, 95% CI 1.12 to 2.05) and 25% with progestogen-only pills (aIRR 1.25, 95% CI 1.14 to 1.36). Natural oestrogen pills did not differ clearly from either comparison pill.</p>
+<span class="label">Practical tips</span>
+<ul class="tips"><li>Do not reassure a woman that a natural oestrogen combined pill removes the clot risk.</li><li>Where combined hormonal contraception is contraindicated because of VTE risk, the progestogen-only pill remains the lower-risk oral option in these data.</li><li>Put the risk in absolute terms: the background rate here was under 6 per 10,000 woman-years, so the absolute increase is small for most healthy young women.</li></ul>
+
+</article>
   </div>
 </section>
-<section class="inside">
-  <div class="section-bar"><div class="line"></div><h2>Also today</h2><div class="line"></div></div>
-  <div class="grid2"><article class="story"><p class="kicker">Women and anticoagulation</p><h3>Rivaroxaban linked to more severe uterine bleeding in younger women</h3><p class="cite">Jo et al. Res Pract Thromb Haemost 2026. PMID 43105549</p><span class="label">Main take</span><p class="take">In a Korean nationwide new-user cohort, DOACs overall were not linked to severe abnormal uterine bleeding against warfarin (HR 1.15). Rivaroxaban was (HR 1.77), and in women of reproductive age the risk was higher still with rivaroxaban (HR 8.27) and edoxaban (HR 4.03).</p><span class="label">Practical tips</span><ul class="tips"><li>Ask about periods before choosing a DOAC for a woman of reproductive age, and again at the first review.</li><li>For heavy periods on rivaroxaban, consider switching to another anticoagulant (dabigatran had a lower risk than warfarin here, HR 0.39) and involve gynaecology early.</li><li>The absolute rate in reproductive-age women on rivaroxaban was 42.90 per 1,000 person-years.</li></ul><p class="caution"><strong>Caution</strong> Observational claims data from one country. Confidence intervals for the drug-level results were wide.</p></article>
-<article class="story"><p class="kicker">Haemophilia A · inhibitors</p><h3>Inhibitors come back in one in six children after successful ITI, mostly within a year</h3><p class="cite">Li et al. Res Pract Thromb Haemost 2026. PMID 43106860</p><span class="label">Main take</span><p class="take">Of 190 Chinese children with severe haemophilia A who achieved immune tolerance, 33 (17.4%) relapsed. Median time to relapse was 4.2 months, and 90.9% of relapses came within 12 months.</p><span class="label">Practical tips</span><ul class="tips"><li>Check inhibitor titre and factor VIII recovery more often in the first year after ITI success.</li><li>Children who needed more rounds of immunosuppression, had lower recovery or bled more during ITI were more likely to relapse. Flag them for closer follow-up.</li><li>The prediction nomogram is not ready for clinical use. It has had no external validation.</li></ul><p class="caution"><strong>Caution</strong> Single-centre retrospective cohort.</p></article>
-</div>
-  <div class="grid2 last"><article class="story"><p class="kicker">Transfusion · major haemorrhage</p><h3>Whole blood does not save more lives in trauma than components</h3><p class="cite">Ghareeb et al. Injury 2026. PMID 43103043</p><span class="label">Main take</span><p class="take">Five randomised trials (2,017 patients) found no mortality difference at 24 hours (RR 1.22, 95% CI 0.95 to 1.56) or 28 to 30 days (RR 1.16, 95% CI 0.98 to 1.38). Whole blood reduced later red cell use by 0.81 units.</p><span class="label">Practical tips</span><ul class="tips"><li>Keep component-based major haemorrhage protocols. These data give no survival case for switching.</li><li>Whole blood is an operational choice for prehospital and remote settings, not a clinical upgrade.</li><li>If whole blood is introduced locally, count total donor exposures, not only red cell units.</li></ul><p class="caution"><strong>Caution</strong> Products and trial designs varied, and the mortality point estimates leaned against whole blood.</p></article>
-<article class="story"><p class="kicker">Laboratory · INR</p><h3>A 10% error in the normal PT mean misclassifies up to one in five INRs</h3><p class="cite">Cho and Lee. Clin Lab 2026. PMID 43102492</p><span class="label">Main take</span><p class="take">Simulating bias in the mean normal prothrombin time on results from 120 warfarin patients, a 10% bias moved 14.2 to 19.2% of INRs across the 2.0 and 3.0 boundaries. Keeping bias within 2.5% cut this to 3.3%.</p><span class="label">Practical tips</span><ul class="tips"><li>Verify the mean normal PT locally with each new reagent lot instead of accepting the manufacturer's value.</li><li>Consider a tolerance of about 2.5% for that check, rather than the 10% many laboratories allow.</li><li>If anticoagulation clinic doses shift after a reagent change, ask the laboratory about the mean normal PT before blaming the patient.</li></ul><p class="caution"><strong>Caution</strong> Simulation from a single laboratory's data, not clinical outcomes.</p></article>
-</div>
-  <div class="zot">
-    <div class="section-bar"><div class="line"></div><h2>From your Zotero library</h2><div class="line"></div></div>
-    <div class="zot-box"><p>Not available this morning. The Zotero access key was not loaded on the box, so items added since Friday could not be read. They will be picked up in the next edition.</p></div>
+
+<section class="section" id="laboratory" aria-labelledby="lab-h">
+  <div class="section-bar lab"><div class="line"></div><h2 id="lab-h">Laboratory haematology</h2><div class="line"></div></div>
+  <div class="cards">
+  <article class="story lab" id="p43114752">
+<p class="kicker lab">Laboratory · DOAC anti-Xa assays</p>
+<h3>Two DOAC anti-Xa assays agree overall, but not near the cut-offs</h3>
+<p class="cite">Lee et al. Blood Coagul Fibrinolysis 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43114752/">PMID 43114752</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1097/MBC.0000000000001477">DOI 10.1097/MBC.0000000000001477</a></p>
+<span class="label">Main take</span>
+<p class="take">Two chromogenic anti-Xa assays, BIOPHEN Heparin LRT and BIOPHEN DiXaI, were compared on 297 residual samples from patients on apixaban, edoxaban or rivaroxaban. Correlation was strong (Spearman 0.981 to 0.995). But LRT read higher than DiXaI for apixaban, by a median of 12.4 ng/mL. Classification concordance at 30 ng/mL was 94.6% for apixaban, 83.1% for edoxaban and 93.6% for rivaroxaban.</p>
+<span class="label">Practical tips</span>
+<ul class="tips"><li>Do not switch assays in the middle of following a patient on a DOAC, especially when the result sits near a decision threshold.</li><li>If your laboratory changes its DOAC anti-Xa assay, check agreement near 30 and 50 ng/mL on its own samples before reporting.</li><li>When a level near a threshold will decide on reversal, surgery or restarting treatment, read it with the timing of the last dose and the clinical picture.</li></ul>
+<p class="caution"><strong>Caution</strong> Single centre. The authors say the assays were not shown to be interchangeable and no assay-specific cut-offs were set.</p>
+</article><article class="story lab" id="p43127633">
+<p class="kicker lab">Laboratory · HIT after cardiac surgery</p>
+<h3>After cardiac surgery, the LLL score separated HIT better than 4Ts</h3>
+<p class="cite">Strickland et al. J Cardiothorac Surg 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43127633/">PMID 43127633</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1186/s13019-026-04671-z">DOI 10.1186/s13019-026-04671-z</a></p>
+<span class="label">Main take</span>
+<p class="take">In 282 adult cardiac surgery patients who had a PF4 immunoassay sent, 8 had a positive serotonin release assay (SRA). The LLL score was higher in SRA-positive than SRA-negative patients (median 4 vs 2, p&lt;0.001), while 4Ts (5 vs 4) and HEP (4 vs 3) were not. Sensitivity was 100% for LLL, 87.5% for 4Ts and 75.0% for HEP. Specificity was low for all three: 39.6%, 7.7% and 26.3%.</p>
+<span class="label">Practical tips</span>
+<ul class="tips"><li>After cardiac bypass, a falling platelet count is common, so 4Ts scores are often intermediate and not very helpful.</li><li>If your laboratory or pharmacy team wants a second scoring tool for post-cardiac surgery patients, LLL is worth considering.</li><li>No score replaces the SRA or an equivalent functional assay when HIT is still suspected.</li></ul>
+<p class="caution"><strong>Caution</strong> Single centre, retrospective, and only 8 SRA-positive cases, so the 100% sensitivity is fragile.</p>
+</article><article class="story lab" id="p43117170">
+<p class="kicker lab">Laboratory · platelet components</p>
+<h3>Routine platelet counts can underestimate platelet concentrates</h3>
+<p class="cite">Dicembre et al. Transfus Med 2026. <a href="https://pubmed.ncbi.nlm.nih.gov/43117170/">PMID 43117170</a> &nbsp;·&nbsp; <a href="https://doi.org/10.1111/tme.70154">DOI 10.1111/tme.70154</a></p>
+<span class="label">Main take</span>
+<p class="take">On Sysmex XN-9000 analysers, impedance (PLT-I) and optical (PLT-O) platelet counts were compared with the fluorescence count (PLT-F) in 103 blood samples and 1005 platelet concentrate samples. In concentrates, PLT-I and PLT-O both underestimated the count, most at the highest values. Agreement with PLT-F was poor for PLT-I (ICC 0.391) and moderate for PLT-O (ICC 0.684).</p>
+<span class="label">Practical tips</span>
+<ul class="tips"><li>For quality control of platelet concentrates, use the fluorescence platelet channel where available.</li><li>If a unit seems to fall short of the platelet content specification, check which counting method was used before rejecting it.</li><li>Correction models helped in this study, but they need local validation before use.</li></ul>
+
+</article>
   </div>
 </section>
+
+<section class="section" id="mcqs" aria-labelledby="mcq-h">
+  <div class="section-bar"><div class="line"></div><h2 id="mcq-h">Test yourself: 3 MCQs</h2><div class="line"></div></div>
+  <p class="section-intro">Single best answer. Tap an option. If JavaScript is off, use Show answer.</p>
+  <div class="mcq-grid">
+  <article class="mcq" data-answer="B" data-qid="1">
+<p class="qnum" id="qn1">Question 1 &nbsp;·&nbsp; Clinical</p>
+<h3 id="qt1">First-line treatment in DLBCL</h3>
+<p class="stem" id="qs1">A 66-year-old man has newly diagnosed DLBCL, IPI 3. Sequencing of the diagnostic biopsy shows MYD88<sup>L265P</sup> and CD79B mutations, placing the tumour in the C5 genetic subtype. He asks whether polatuzumab-based treatment is worth it for him. Which statement best reflects the POLARIX genetic substudy?</p>
+<ol class="options" role="group" aria-labelledby="qs1"><li><button type="button" class="opt" data-key="A" aria-pressed="false"><span class="letter" aria-hidden="true">A</span><span class="opt-text">Pola-R-CHP improved 5-year PFS over R-CHOP in every genetic subtype</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="B" aria-pressed="false"><span class="letter" aria-hidden="true">B</span><span class="opt-text">In C5 DLBCL, 5-year PFS was 70.4% with Pola-R-CHP against 40.7% with R-CHOP</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="C" aria-pressed="false"><span class="letter" aria-hidden="true">C</span><span class="opt-text">Pola-R-CHP was inferior to R-CHOP in C5 DLBCL</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="D" aria-pressed="false"><span class="letter" aria-hidden="true">D</span><span class="opt-text">Genetic subtype did not influence the benefit of Pola-R-CHP</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="E" aria-pressed="false"><span class="letter" aria-hidden="true">E</span><span class="opt-text">Pola-R-CHP improved overall survival but not PFS in C5 DLBCL</span><span class="mark" aria-hidden="true"></span></button></li></ol>
+<p class="mcq-live" aria-live="polite"></p>
+<details class="answer"><summary>Show answer</summary>
+<div class="ans-body"><p><span class="ans">Answer: B.</span> The 5-year PFS advantage for Pola-R-CHP was confined to C5 (HR 0.37, p=0.002). Patients with C1 to C4 DLBCL had comparable PFS with either regimen.</p>
+<p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/43131212/">PMID 43131212</a></p></div>
+</details>
+<button type="button" class="try-again" hidden>Try again</button>
+</article><article class="mcq lab" data-answer="B" data-qid="2">
+<p class="qnum" id="qn2">Question 2 &nbsp;·&nbsp; Laboratory</p>
+<h3 id="qt2">DOAC level near a decision threshold</h3>
+<p class="stem" id="qs2">A 78-year-old woman on apixaban needs urgent surgery. Her DOAC level by a chromogenic anti-Xa assay is 34 ng/mL, just above a 30 ng/mL threshold used locally. The laboratory has recently changed from BIOPHEN DiXaI to BIOPHEN Heparin LRT. Which statement is most accurate?</p>
+<ol class="options" role="group" aria-labelledby="qs2"><li><button type="button" class="opt" data-key="A" aria-pressed="false"><span class="letter" aria-hidden="true">A</span><span class="opt-text">The two assays are interchangeable, so the change does not matter</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="B" aria-pressed="false"><span class="letter" aria-hidden="true">B</span><span class="opt-text">The assays correlated strongly, but LRT read higher than DiXaI for apixaban (median +12.4 ng/mL), so a result near the threshold may be classified differently</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="C" aria-pressed="false"><span class="letter" aria-hidden="true">C</span><span class="opt-text">LRT always reads lower than DiXaI</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="D" aria-pressed="false"><span class="letter" aria-hidden="true">D</span><span class="opt-text">Anti-Xa assays cannot measure apixaban</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="E" aria-pressed="false"><span class="letter" aria-hidden="true">E</span><span class="opt-text">The result proves the drug level is above the on-therapy range</span><span class="mark" aria-hidden="true"></span></button></li></ol>
+<p class="mcq-live" aria-live="polite"></p>
+<details class="answer"><summary>Show answer</summary>
+<div class="ans-body"><p><span class="ans">Answer: B.</span> Spearman correlation was 0.981 for apixaban, but the median LRT minus DiXaI difference was +12.4 ng/mL, and apixaban discordance at 30 and 50 ng/mL consistently reflected a higher LRT classification. Assay-specific cut-offs were not established.</p>
+<p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/43114752/">PMID 43114752</a></p></div>
+</details>
+<button type="button" class="try-again" hidden>Try again</button>
+</article><article class="mcq" data-answer="C" data-qid="3">
+<p class="qnum" id="qn3">Question 3 &nbsp;·&nbsp; Clinical</p>
+<h3 id="qt3">Anticoagulation for left ventricular thrombus</h3>
+<p class="stem" id="qs3">A 58-year-old man with an anterior myocardial infarction 2 weeks ago has a left ventricular thrombus on echocardiography. He asks for a DOAC instead of warfarin to avoid INR checks. Which statement best reflects the Mayo Clinic multicentre cohort?</p>
+<ol class="options" role="group" aria-labelledby="qs3"><li><button type="button" class="opt" data-key="A" aria-pressed="false"><span class="letter" aria-hidden="true">A</span><span class="opt-text">Warfarin gave clearly better thrombus resolution at 1 year</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="B" aria-pressed="false"><span class="letter" aria-hidden="true">B</span><span class="opt-text">DOACs caused more major bleeding than warfarin</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="C" aria-pressed="false"><span class="letter" aria-hidden="true">C</span><span class="opt-text">Thrombus resolution, stroke or TIA and major bleeding at 1 year did not differ between DOACs and warfarin</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="D" aria-pressed="false"><span class="letter" aria-hidden="true">D</span><span class="opt-text">DOACs should be avoided because of a higher stroke rate</span><span class="mark" aria-hidden="true"></span></button></li><li><button type="button" class="opt" data-key="E" aria-pressed="false"><span class="letter" aria-hidden="true">E</span><span class="opt-text">Ischaemic cardiomyopathy was linked to faster thrombus resolution than non-ischaemic cardiomyopathy</span><span class="mark" aria-hidden="true"></span></button></li></ol>
+<p class="mcq-live" aria-live="polite"></p>
+<details class="answer"><summary>Show answer</summary>
+<div class="ans-body"><p><span class="ans">Answer: C.</span> At 1 year, resolution was 64.5% with DOACs vs 60% with warfarin, stroke or TIA 2.5% vs 2.5%, and major bleeding 2.5% vs 2.2%. Non-ischaemic cardiomyopathy was linked to faster resolution. The data are retrospective.</p>
+<p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/43122585/">PMID 43122585</a></p></div>
+</details>
+<button type="button" class="try-again" hidden>Try again</button>
+</article>
+  </div>
+  <p class="scoreline" id="mcq-score" aria-live="polite" hidden></p>
+</section>
+
 <footer>
-  <div class="footer-title">
-    Blood<svg class="drop footer-drop" viewBox="0 0 48 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="#C4122E" d="M24 2C24 2 5.5 27.5 5.5 46.2c0 10.6 8.2 19.3 18.5 19.3s18.5-8.7 18.5-19.3C42.5 27.5 24 2 24 2z"/><path fill="#ffffff" opacity="0.28" d="M16.8 42.5c-1.4-8.4 3.6-19.2 7.4-27.2 2.8 6.6 7.4 16.8 6.2 26.2-1.6 5.6-9.4 7.2-13.6 1z"/></svg>Doctor News
-  </div>
-  <div class="brand-line">Dr Abdul Mannan FRCPath FCPS · Blood<svg class="drop sm" viewBox="0 0 48 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="#C4122E" d="M24 2C24 2 5.5 27.5 5.5 46.2c0 10.6 8.2 19.3 18.5 19.3s18.5-8.7 18.5-19.3C42.5 27.5 24 2 24 2z"/></svg>Doctor · contact@blooddoctor.co</div>
+  <div class="footer-title">Blood<svg class="drop footer-drop" viewBox="0 0 48 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="#C4122E" d="M24 2C24 2 5.5 27.5 5.5 46.2c0 10.6 8.2 19.3 18.5 19.3s18.5-8.7 18.5-19.3C42.5 27.5 24 2 24 2z"/><path fill="#ffffff" opacity="0.28" d="M16.8 42.5c-1.4-8.4 3.6-19.2 7.4-27.2 2.8 6.6 7.4 16.8 6.2 26.2-1.6 5.6-9.4 7.2-13.6 1z"/></svg>Doctor News</div>
+  <div class="brand-line">Dr Abdul Mannan FRCPath FCPS · Blood<svg class="drop sm" viewBox="0 0 48 72" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path fill="#C4122E" d="M24 2C24 2 5.5 27.5 5.5 46.2c0 10.6 8.2 19.3 18.5 19.3s18.5-8.7 18.5-19.3C42.5 27.5 24 2 24 2z"/><path fill="#ffffff" opacity="0.28" d="M16.8 42.5c-1.4-8.4 3.6-19.2 7.4-27.2 2.8 6.6 7.4 16.8 6.2 26.2-1.6 5.6-9.4 7.2-13.6 1z"/></svg>Doctor · contact@blooddoctor.co</div>
+  <p class="footer-note">Summaries are based on published abstracts and are for education. Check the full paper before changing practice.</p>
 </footer>
-
 </div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  root.classList.add("js");
+  var cards=Array.prototype.slice.call(document.querySelectorAll(".mcq[data-answer]"));
+  var scoreEl=document.getElementById("mcq-score");
+  function updateScore(){
+    if(!scoreEl) return;
+    var answered=0,correct=0;
+    cards.forEach(function(c){
+      if(c.classList.contains("answered")){
+        answered+=1;
+        if(c.classList.contains("got-it")) correct+=1;
+      }
+    });
+    if(!answered){ scoreEl.hidden=true; scoreEl.textContent=""; return; }
+    scoreEl.hidden=false;
+    scoreEl.textContent=correct+" of "+cards.length+" correct";
+  }
+  cards.forEach(function(card){
+    var answer=card.getAttribute("data-answer");
+    var buttons=Array.prototype.slice.call(card.querySelectorAll("button.opt"));
+    var details=card.querySelector("details.answer");
+    var tryBtn=card.querySelector(".try-again");
+    var live=card.querySelector(".mcq-live");
+    function lock(chosen){
+      if(card.classList.contains("answered")) return;
+      var ok=chosen===answer;
+      card.classList.add("answered");
+      if(ok) card.classList.add("got-it");
+      buttons.forEach(function(b){
+        var k=b.getAttribute("data-key");
+        b.disabled=true;
+        b.setAttribute("aria-pressed", k===chosen ? "true" : "false");
+        if(k===answer) b.classList.add("correct");
+        if(k===chosen && !ok) b.classList.add("wrong");
+      });
+      if(details) details.open=true;
+      if(tryBtn) tryBtn.hidden=false;
+      if(live) live.textContent=ok ? "Correct." : "Not quite. The answer is "+answer+".";
+      updateScore();
+    }
+    buttons.forEach(function(btn){
+      btn.addEventListener("click", function(){ lock(btn.getAttribute("data-key")); });
+    });
+    if(tryBtn){
+      tryBtn.addEventListener("click", function(){
+        card.classList.remove("answered","got-it");
+        buttons.forEach(function(b){
+          b.disabled=false;
+          b.classList.remove("correct","wrong");
+          b.setAttribute("aria-pressed","false");
+        });
+        if(details) details.open=false;
+        tryBtn.hidden=true;
+        if(live) live.textContent="";
+        updateScore();
+      });
+    }
+  });
+})();
+</script>
+
 </body>
 </html>
